@@ -1,11 +1,11 @@
-# 🎛️ Monitor Studio Pro v3.0
+# 🎛️ Monitor Controller
 
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 [![Framework](https://img.shields.io/badge/GUI-PyQt6-green.svg)](https://www.riverbankcomputing.com/software/pyqt/)
 [![Protocol](https://img.shields.io/badge/Protocol-DDC%2FCI-orange.svg)](https://en.wikipedia.org/wiki/Display_Data_Channel)
 [![License](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 
-**Monitor Studio Pro**, hem donanımsal **DDC/CI** protokolünü hem de donanım desteksiz ekranlar için tıklamaya engel olmayan **Yazılımsal Dimmer Overlay & Mavi Işık Filtresini** birleştiren ultra-modern masaüstü ekran yöneticisidir.
+**Monitor Controller**, hem donanımsal **DDC/CI** protokolünü hem de donanım desteksiz ekranlar için tıklamaya engel olmayan **Yazılımsal Dimmer Overlay & Mavi Işık Filtresini** birleştiren modern masaüstü ekran yöneticisidir.
 
 ---
 
@@ -26,8 +26,8 @@
 
 ### 1. Depoyu Klonlayın
 ```bash
-git clone https://github.com/KULLANICI_ADI/REPOSITORY_ADI.git
-cd REPOSITORY_ADI
+git clone https://github.com/mfk9905/monitor-contoller.git
+cd monitor-contoller
 ```
 
 ### 2. Gerekli Modülleri Yükleyin

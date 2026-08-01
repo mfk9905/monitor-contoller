@@ -219,7 +219,7 @@ class MonitorControlApp(QWidget):
         return QIcon(pixmap)
 
     def initUI(self):
-        self.setWindowTitle('MONITOR STUDIO PRO')
+        self.setWindowTitle('Monitor Controller')
         self.setWindowIcon(self.create_app_icon())
         self.setGeometry(450, 140, 580, 740)
 
@@ -361,10 +361,8 @@ class MonitorControlApp(QWidget):
         header_layout = QHBoxLayout()
         
         title_box = QVBoxLayout()
-        app_title = QLabel('MONITOR STUDIO')
+        app_title = QLabel('MONITOR CONTROLLER')
         app_title.setFont(QFont('Segoe UI', 18, QFont.Weight.Bold))
-        app_title.setStyleSheet('color: #FFFFFF; letter-spacing: 1px;')
-        
         app_subtitle = QLabel('Akıllı Donanımsal & Yazılımsal Ekran Yöneticisi')
         app_subtitle.setStyleSheet('color: #64748B; font-size: 11px;')
         title_box.addWidget(app_title)
@@ -377,6 +375,7 @@ class MonitorControlApp(QWidget):
         header_layout.addStretch()
         header_layout.addWidget(self.mode_badge)
         main_layout.addLayout(header_layout)
+
 
         # --- TÜM SLIDER VE WIDGET'LARI ÖNCE OLUŞTUR ---
         self.brightness_label = QLabel('☀️ Parlaklık')
@@ -620,7 +619,7 @@ class MonitorControlApp(QWidget):
     def create_tray_icon(self):
         self.tray_icon = QSystemTrayIcon(self)
         self.tray_icon.setIcon(self.create_app_icon())
-        self.tray_icon.setToolTip("MONITOR STUDIO PRO")
+        self.tray_icon.setToolTip("Monitor Controller")
 
         tray_menu = QMenu()
 
@@ -665,7 +664,7 @@ class MonitorControlApp(QWidget):
         if self.tray_icon.isVisible():
             self.hide()
             self.tray_icon.showMessage(
-                "MONITOR STUDIO PRO",
+                "Monitor Controller",
                 "Uygulama arka planda çalışmaya devam ediyor.",
                 QSystemTrayIcon.MessageIcon.Information,
                 2000
